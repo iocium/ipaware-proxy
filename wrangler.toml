@@ -1,0 +1,18 @@
+name = "ipaware-proxy"
+main = "src/index.ts"
+compatibility_date = "2025-02-21"
+
+account_id = "b0e6b19da3df3101d8e5f1f95fa3dcb7"
+workers_dev = true
+
+[observability]
+enabled = true
+
+[vars]
+# Optional override for the upstream API base URL
+# IPAWARE_BASE_URL = "https://api.ipaware.io"
+IPAWARE_CACHE_TTL = 300
+
+[[kv_namespaces]]
+binding = "KV"
+id = "5851ed4982014e26a4e71ff7e6d27fe2"

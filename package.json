@@ -1,0 +1,19 @@
+{
+  "name": "ipaware-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate-version.mjs",
+    "predev": "npm run generate",
+    "predeploy": "npm run generate",
+    "pretypes": "npm run generate",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "wrangler": "^4.69.0"
+  }
+}
